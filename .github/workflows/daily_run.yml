@@ -33,6 +33,7 @@ jobs:
           pip install tabulate
           pip install lxml
           pip install requests
+          pip install html5lib
       - name: ls_show
         run: |
           python sxxp.py
