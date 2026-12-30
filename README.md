@@ -8,8 +8,8 @@ List of STOXX Europe 600 historical constituents from 2026/11/05 to present. CSV
 **'sxxp_historical_components.csv'**  contains historical STOXX Europe 600 index membership from 2026 til present. Output from **'sxxp.py'**
 
 ## Latest Changes
-STOXX Europe 600 Constituents Auto Renew at **2026-12-29 19:46:03**
+STOXX Europe 600 Constituents Auto Renew at **2026-12-30 05:39:41**
 
 | date       | added_tickers                                                                         | removed_tickers                                                                   |
 |:-----------|:--------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------|
-| 2026-12-26 | ['HBR.L', 'TECN.SW', 'CAMX.ST', 'HTWS.L', 'PGE.WA', 'BRAV.ST', 'OPTIMA.AT', 'STR.VI'] | ['CSG.AS', 'IVG.MI', 'TOM.OL', 'DHER.DE', 'ZAB.WA', 'ZEAL.CO', 'HOC.L', 'REC.MI'] |
+| 2026-12-26 | ['CAMX.ST', 'HTWS.L', 'HBR.L', 'STR.VI', 'OPTIMA.AT', 'BRAV.ST', 'PGE.WA', 'TECN.SW'] | ['IVG.MI', 'HOC.L', 'REC.MI', 'CSG.AS', 'DHER.DE', 'TOM.OL', 'ZEAL.CO', 'ZAB.WA'] |
